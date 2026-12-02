@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.38.1](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.38.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **mcp:** fail closed at creation when a task handle already needs input ([#2593](https://github.com/Twigpine/openclaude/issues/2593)) ([10b1498](https://github.com/Twigpine/openclaude/commit/10b14987275fca42cc38522a3b763116d50ea7ed))
+
 ## [0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)
 
 
